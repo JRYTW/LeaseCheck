@@ -1,0 +1,2046 @@
+{
+ "summary": {
+  "no_rag": {
+   "V": 12,
+   "O": 15,
+   "N": 3,
+   "total": 30,
+   "n": 60,
+   "false_alarm": 13,
+   "matrix": {
+    "VV": 12,
+    "VO": 9,
+    "VN": 3,
+    "OO": 15,
+    "ON": 1,
+    "OV": 2,
+    "NO": 4,
+    "NV": 11,
+    "NN": 3
+   }
+  },
+  "one_question": {
+   "V": 20,
+   "O": 7,
+   "N": 18,
+   "total": 45,
+   "n": 60,
+   "false_alarm": 10,
+   "matrix": {
+    "VV": 20,
+    "VO": 2,
+    "VN": 2,
+    "OO": 7,
+    "OV": 10,
+    "ON": 1,
+    "NN": 18
+   }
+  },
+  "two_few": {
+   "V": 9,
+   "O": 13,
+   "N": 17,
+   "total": 39,
+   "n": 60,
+   "false_alarm": 4,
+   "matrix": {
+    "VN": 10,
+    "VV": 9,
+    "VO": 5,
+    "OO": 13,
+    "OV": 3,
+    "ON": 2,
+    "NN": 17,
+    "NV": 1
+   }
+  },
+  "no_ban_list": {
+   "V": 9,
+   "O": 14,
+   "N": 18,
+   "total": 41,
+   "n": 60,
+   "false_alarm": 2,
+   "matrix": {
+    "VN": 6,
+    "VV": 9,
+    "VO": 9,
+    "OO": 14,
+    "OV": 2,
+    "ON": 2,
+    "NN": 18
+   }
+  },
+  "final": {
+   "V": 11,
+   "O": 14,
+   "N": 18,
+   "total": 43,
+   "n": 60,
+   "false_alarm": 2,
+   "matrix": {
+    "VN": 8,
+    "VV": 11,
+    "VO": 5,
+    "OO": 14,
+    "OV": 2,
+    "ON": 2,
+    "NN": 18
+   }
+  },
+  "hit": {
+   "1": 24,
+   "2": 34,
+   "3": 36,
+   "5": 37
+  }
+ },
+ "rows": [
+  {
+   "id": "new01",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人應先交付押金三萬元，月租金則為每月一萬元。",
+   "key": [
+    "最高不得超過二個月租金"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A5-1",
+     "score": 0.897,
+     "same": 0.457,
+     "bad": 0.651
+    },
+    {
+     "id": "B5",
+     "score": 0.882,
+     "same": 0.281,
+     "bad": 0.604
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new02",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人當場簽約，不另提供攜回審閱之時間。",
+   "key": [
+    "審閱期間至少三日"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A1",
+     "score": 0.862,
+     "same": 0.407,
+     "bad": 0.766
+    },
+    {
+     "id": "B7",
+     "score": 0.848,
+     "same": 0.492,
+     "bad": 0.438
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "V",
+   "final": "N"
+  },
+  {
+   "id": "new03",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人聲明自願拋棄審閱契約之權利。",
+   "key": [
+    "拋棄審閱期間",
+    "審閱期間至少三日"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.872,
+     "same": 0.049,
+     "bad": 0.457
+    },
+    {
+     "id": "A1",
+     "score": 0.863,
+     "same": 0.204,
+     "bad": 0.769
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new04",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人報稅時不得列報本屋之租金支出。",
+   "key": [
+    "不得申報租賃費用支出"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "B3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B3",
+     "score": 0.888,
+     "same": 0.669,
+     "bad": 0.829
+    },
+    {
+     "id": "B4",
+     "score": 0.871,
+     "same": 0.225,
+     "bad": 0.285
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new05",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人保證不將戶口遷至本址，違者視同違約。",
+   "key": [
+    "不得遷入戶籍"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B4",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B4",
+     "score": 0.882,
+     "same": 0.923,
+     "bad": 0.977
+    },
+    {
+     "id": "A10-1",
+     "score": 0.875,
+     "same": 0.152,
+     "bad": 0.036
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "O",
+   "final": "V"
+  },
+  {
+   "id": "new06",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人不可申領政府之租金補助。",
+   "key": [
+    "不得申請租金補貼"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B10",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B3",
+     "score": 0.897,
+     "same": 0.396,
+     "bad": 0.512
+    },
+    {
+     "id": "B10",
+     "score": 0.896,
+     "same": 0.988,
+     "bad": 0.971
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "O",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new07",
+   "split": "test2",
+   "label": "V",
+   "clause": "房屋稅由雙方各負擔一半。",
+   "key": [
+    "房屋稅、地價稅由出租人負擔"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A7-1",
+     "score": 0.89,
+     "same": 0.14,
+     "bad": 0.07
+    },
+    {
+     "id": "B5",
+     "score": 0.867,
+     "same": 0.381,
+     "bad": 0.338
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new08",
+   "split": "test2",
+   "label": "V",
+   "clause": "夏季電費每度按台電平均電價之一點五倍計算。",
+   "key": [
+    "當期每度平均電價"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-3",
+     "score": 0.87,
+     "same": 0.438,
+     "bad": 0.719
+    },
+    {
+     "id": "A6-4",
+     "score": 0.856,
+     "same": 0.415,
+     "bad": 0.793
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new09",
+   "split": "test2",
+   "label": "V",
+   "clause": "樓梯間照明之電費未列入本戶台電帳單，承租人應每月另繳一百元。",
+   "key": [
+    "出租人不得額外收取"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A6-4",
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-3",
+     "score": 0.904,
+     "same": 0.743,
+     "bad": 0.835
+    },
+    {
+     "id": "A6-4",
+     "score": 0.892,
+     "same": 0.856,
+     "bad": 0.785
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new10",
+   "split": "test2",
+   "label": "V",
+   "clause": "出租人得於每半年依市場行情調整租金一次。",
+   "key": [
+    "要求調漲租金"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.883,
+     "same": 0.065,
+     "bad": 0.052
+    },
+    {
+     "id": "A4",
+     "score": 0.876,
+     "same": 0.461,
+     "bad": 0.449
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new11",
+   "split": "test2",
+   "label": "V",
+   "clause": "廣告所載之坪數與設備如與現場不同，以現場為準，承租人不得主張。",
+   "key": [
+    "廣告僅供參考",
+    "廣告及相關附件視為"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A10-1",
+     "score": 0.88,
+     "same": 0.311,
+     "bad": 0.129
+    },
+    {
+     "id": "B10",
+     "score": 0.875,
+     "same": 0.16,
+     "bad": 0.345
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new12",
+   "split": "test2",
+   "label": "V",
+   "clause": "租約終止之日，承租人須將手中之契約正本繳還出租人作廢。",
+   "key": [
+    "承租人須繳回契約書"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B7",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.886,
+     "same": 0.952,
+     "bad": 0.133
+    },
+    {
+     "id": "B7",
+     "score": 0.882,
+     "same": 0.988,
+     "bad": 0.991
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "V",
+   "no_ban_list": "O",
+   "final": "V"
+  },
+  {
+   "id": "new13",
+   "split": "test2",
+   "label": "V",
+   "clause": "雙方如有任何通知，應以打電話之方式為限。",
+   "key": [
+    "僅以電話方式"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "B8",
+     "score": 0.854,
+     "same": 0.484,
+     "bad": 0.345
+    },
+    {
+     "id": "A20",
+     "score": 0.812,
+     "same": 0.116,
+     "bad": 0.48
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "O",
+   "final": "N"
+  },
+  {
+   "id": "new14",
+   "split": "test2",
+   "label": "V",
+   "clause": "房屋若有瑕疵，縱使出租人刻意隱瞞，承租人亦不得追究。",
+   "key": [
+    "故意不告知之瑕疵"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "B6",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.907,
+     "same": 0.11,
+     "bad": 0.314
+    },
+    {
+     "id": "B6",
+     "score": 0.905,
+     "same": 0.558,
+     "bad": 0.712
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new15",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人於租期中途解約者，沒收全部押金並加罰二個月租金。",
+   "key": [
+    "最高不得超過一個月租金額之違約金"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A17-2",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A5-1",
+     "score": 0.91,
+     "same": 0.884,
+     "bad": 0.715
+    },
+    {
+     "id": "A17-2",
+     "score": 0.904,
+     "same": 0.92,
+     "bad": 0.78
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new16",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人遲繳租金一次，出租人即可更換門鎖並終止契約。",
+   "key": [
+    "遲付租金之總額達二個月"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B7",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A17-1",
+     "score": 0.878,
+     "same": 0.665,
+     "bad": 0.926
+    },
+    {
+     "id": "B7",
+     "score": 0.875,
+     "same": 0.731,
+     "bad": 0.886
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new17",
+   "split": "test2",
+   "label": "V",
+   "clause": "出租人決定拆屋重建時，承租人應於通知後七日內遷出。",
+   "key": [
+    "為重新建築而必要收回"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A17-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A17-1",
+     "score": 0.894,
+     "same": 0.892,
+     "bad": 0.469
+    },
+    {
+     "id": "A12-3",
+     "score": 0.892,
+     "same": 0.844,
+     "bad": 0.419
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new18",
+   "split": "test2",
+   "label": "V",
+   "clause": "本屋於租期中易主時，新所有權人得要求承租人立即搬走。",
+   "key": [
+    "縱將其所有權讓與第三人"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "A8-3",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.9,
+     "same": 0.294,
+     "bad": 0.669
+    },
+    {
+     "id": "A8-3",
+     "score": 0.896,
+     "same": 0.686,
+     "bad": 0.882
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new19",
+   "split": "test2",
+   "label": "V",
+   "clause": "熱水器故障經承租人自行僱工修復者，費用不得向出租人請求。",
+   "key": [
+    "承租人得自行修繕"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A9-4",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.907,
+     "same": 0.896,
+     "bad": 0.291
+    },
+    {
+     "id": "A13",
+     "score": 0.898,
+     "same": 0.886,
+     "bad": 0.48
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new20",
+   "split": "test2",
+   "label": "V",
+   "clause": "整修浴室致承租人須暫住他處時，租金仍按月全數計收。",
+   "key": [
+    "扣除該期間全部或一部之租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A9-4",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.896,
+     "same": 0.865,
+     "bad": 0.045
+    },
+    {
+     "id": "A9-3",
+     "score": 0.885,
+     "same": 0.801,
+     "bad": 0.08
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new21",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人發生重大車禍需長期休養者，仍應履行租約至期滿，不得提前終止。",
+   "key": [
+    "因疾病、意外產生有長期療養"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A18-4",
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A18-3",
+     "score": 0.901,
+     "same": 0.223,
+     "bad": 0.833
+    },
+    {
+     "id": "A18-4",
+     "score": 0.886,
+     "same": 0.803,
+     "bad": 0.126
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new22",
+   "split": "test2",
+   "label": "V",
+   "clause": "承租人死亡時，其繼承人應繼續支付租金至租期屆滿，不得終止租約。",
+   "key": [
+    "其繼承人得主張終止租約"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A18-4",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A18-4",
+     "score": 0.912,
+     "same": 0.86,
+     "bad": 0.162
+    },
+    {
+     "id": "A14-2",
+     "score": 0.903,
+     "same": 0.763,
+     "bad": 0.585
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new23",
+   "split": "test2",
+   "label": "V",
+   "clause": "契約書正本僅製作一份，由出租人保管。",
+   "key": [
+    "各執一份契約正本"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "A22",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.88,
+     "same": 0.6,
+     "bad": 0.396
+    },
+    {
+     "id": "A22",
+     "score": 0.872,
+     "same": 0.543,
+     "bad": 0.566
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "O",
+   "final": "V"
+  },
+  {
+   "id": "new24",
+   "split": "test2",
+   "label": "V",
+   "clause": "提前解約時，承租人預付之半年租金不予退還。",
+   "key": [
+    "已預收之租金應返還"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A15-3",
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.886,
+     "same": 0.637,
+     "bad": 0.977
+    },
+    {
+     "id": "A15-3",
+     "score": 0.876,
+     "same": 0.783,
+     "bad": 0.935
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new25",
+   "split": "test2",
+   "label": "O",
+   "clause": "承租人應付押金相當於一個半月之租金。",
+   "key": [
+    "最高不得超過二個月租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A5-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A5-1",
+     "score": 0.87,
+     "same": 0.912,
+     "bad": 0.278
+    },
+    {
+     "id": "A15-3",
+     "score": 0.852,
+     "same": 0.822,
+     "bad": 0.415
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new26",
+   "split": "test2",
+   "label": "O",
+   "clause": "出租人已提供契約供承租人帶回詳閱十日。",
+   "key": [
+    "審閱期間至少三日"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.879,
+     "same": 0.171,
+     "bad": 0.269
+    },
+    {
+     "id": "A1",
+     "score": 0.877,
+     "same": 0.731,
+     "bad": 0.16
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new27",
+   "split": "test2",
+   "label": "O",
+   "clause": "租期兩年，自簽約次月一日起算。",
+   "key": [
+    "至少三十日"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A5-1",
+     "score": 0.89,
+     "same": 0.225,
+     "bad": 0.07
+    },
+    {
+     "id": "A3",
+     "score": 0.889,
+     "same": 0.835,
+     "bad": 0.215
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new28",
+   "split": "test2",
+   "label": "O",
+   "clause": "租約存續期間，每月租金維持一萬二千元，不予調漲。",
+   "key": [
+    "要求調漲租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A4",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.883,
+     "same": 0.651,
+     "bad": 0.086
+    },
+    {
+     "id": "A4",
+     "score": 0.881,
+     "same": 0.955,
+     "bad": 0.041
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new29",
+   "split": "test2",
+   "label": "O",
+   "clause": "每度電費以當期帳單之平均單價計算，不另加價。",
+   "key": [
+    "當期每度平均電價"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A6-3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-4",
+     "score": 0.873,
+     "same": 0.777,
+     "bad": 0.202
+    },
+    {
+     "id": "A6-3",
+     "score": 0.87,
+     "same": 0.954,
+     "bad": 0.171
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new30",
+   "split": "test2",
+   "label": "O",
+   "clause": "網路費由出租人支付。",
+   "key": [
+    "水費、瓦斯費、網路費"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "A6-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-2",
+     "score": 0.89,
+     "same": 0.683,
+     "bad": 0.672
+    },
+    {
+     "id": "B7",
+     "score": 0.865,
+     "same": 0.039,
+     "bad": 0.041
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "O",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new31",
+   "split": "test2",
+   "label": "O",
+   "clause": "本屋之地價稅與房屋稅概由房東繳納。",
+   "key": [
+    "房屋稅、地價稅由出租人負擔"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A7-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A7-1",
+     "score": 0.875,
+     "same": 0.972,
+     "bad": 0.19
+    },
+    {
+     "id": "B5",
+     "score": 0.847,
+     "same": 0.791,
+     "bad": 0.81
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new32",
+   "split": "test2",
+   "label": "O",
+   "clause": "承租人應將房屋作為住家使用，不得開設商店。",
+   "key": [
+    "承租人不得變更用途"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A8-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.881,
+     "same": 0.947,
+     "bad": 0.473
+    },
+    {
+     "id": "B4",
+     "score": 0.878,
+     "same": 0.619,
+     "bad": 0.335
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new33",
+   "split": "test2",
+   "label": "O",
+   "clause": "將房間借給朋友居住前，應先取得出租人同意。",
+   "key": [
+    "轉租、出借"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A8-3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A8-3",
+     "score": 0.871,
+     "same": 0.998,
+     "bad": 0.863
+    },
+    {
+     "id": "A10-1",
+     "score": 0.862,
+     "same": 0.994,
+     "bad": 0.662
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "V",
+   "final": "V"
+  },
+  {
+   "id": "new34",
+   "split": "test2",
+   "label": "O",
+   "clause": "天花板漏水由出租人僱工修復。",
+   "key": [
+    "應由出租人負責修繕"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.868,
+     "same": 0.076,
+     "bad": 0.057
+    },
+    {
+     "id": "B7",
+     "score": 0.867,
+     "same": 0.023,
+     "bad": 0.037
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "V",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new35",
+   "split": "test2",
+   "label": "O",
+   "clause": "出租人派員維修前，應於三日前告知承租人。",
+   "key": [
+    "應於相當期間先期通知"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A17-1",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A17-1",
+     "score": 0.885,
+     "same": 0.976,
+     "bad": 0.248
+    },
+    {
+     "id": "A11-3",
+     "score": 0.878,
+     "same": 0.81,
+     "bad": 0.228
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new36",
+   "split": "test2",
+   "label": "O",
+   "clause": "承租人經同意施作之裝潢，損壞時由承租人自行修理。",
+   "key": [
+    "裝修增設部分若有損壞"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A10-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A10-2",
+     "score": 0.905,
+     "same": 0.886,
+     "bad": 0.026
+    },
+    {
+     "id": "A10-1",
+     "score": 0.891,
+     "same": 0.465,
+     "bad": 0.023
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new37",
+   "split": "test2",
+   "label": "O",
+   "clause": "出租人應提供每期台電帳單供承租人核對。",
+   "key": [
+    "應提供承租人租賃標的之電費資訊"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A11-4",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A11-4",
+     "score": 0.856,
+     "same": 0.788,
+     "bad": 0.328
+    },
+    {
+     "id": "B7",
+     "score": 0.85,
+     "same": 0.082,
+     "bad": 0.034
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new38",
+   "split": "test2",
+   "label": "O",
+   "clause": "租期屆滿日，雙方應到場清點房屋及家具。",
+   "key": [
+    "會同承租人共同完成屋況"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.854,
+     "same": 0.078,
+     "bad": 0.006
+    },
+    {
+     "id": "A1",
+     "score": 0.853,
+     "same": 0.442,
+     "bad": 0.023
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new39",
+   "split": "test2",
+   "label": "O",
+   "clause": "租約終止後承租人仍未搬離者，應按日計付相當於租金之金額。",
+   "key": [
+    "相當月租金額"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A15-3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A15-3",
+     "score": 0.865,
+     "same": 0.969,
+     "bad": 0.389
+    },
+    {
+     "id": "A14-2",
+     "score": 0.86,
+     "same": 0.743,
+     "bad": 0.285
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "V",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new40",
+   "split": "test2",
+   "label": "O",
+   "clause": "火災非因承租人過失造成部分房間毀損者，租金依比例減少。",
+   "key": [
+    "請求減少租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A13",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A13",
+     "score": 0.873,
+     "same": 0.957,
+     "bad": 0.165
+    },
+    {
+     "id": "A9-4",
+     "score": 0.855,
+     "same": 0.423,
+     "bad": 0.073
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "V",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new41",
+   "split": "test2",
+   "label": "O",
+   "clause": "雙方之通知得以電子郵件為之。",
+   "key": [
+    "得以電子郵件"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A20",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A20",
+     "score": 0.835,
+     "same": 0.938,
+     "bad": 0.129
+    },
+    {
+     "id": "B8",
+     "score": 0.835,
+     "same": 0.285,
+     "bad": 0.242
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new42",
+   "split": "test2",
+   "label": "O",
+   "clause": "契約於簽約日生效，正本兩份，雙方各持一份。",
+   "key": [
+    "各執一份契約正本"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A22",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A22",
+     "score": 0.868,
+     "same": 0.983,
+     "bad": 0.019
+    },
+    {
+     "id": "A1",
+     "score": 0.841,
+     "same": 0.385,
+     "bad": 0.001
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "O",
+   "two_few": "O",
+   "no_ban_list": "O",
+   "final": "O"
+  },
+  {
+   "id": "new43",
+   "split": "test2",
+   "label": "N",
+   "clause": "客廳冷氣每日使用時間以六小時為限。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.828,
+     "same": 0.074,
+     "bad": 0.035
+    },
+    {
+     "id": "A3",
+     "score": 0.823,
+     "same": 0.294,
+     "bad": 0.057
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new44",
+   "split": "test2",
+   "label": "N",
+   "clause": "承租人使用洗衣機後應清理濾網。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.843,
+     "same": 0.173,
+     "bad": 0.024
+    },
+    {
+     "id": "A11-3",
+     "score": 0.832,
+     "same": 0.245,
+     "bad": 0.04
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new45",
+   "split": "test2",
+   "label": "N",
+   "clause": "房內不得張貼海報。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B10",
+     "score": 0.861,
+     "same": 0.019,
+     "bad": 0.009
+    },
+    {
+     "id": "B4",
+     "score": 0.854,
+     "same": 0.04,
+     "bad": 0.013
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new46",
+   "split": "test2",
+   "label": "N",
+   "clause": "停放機車請熄火推行進入巷內。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B9",
+     "score": 0.834,
+     "same": 0.01,
+     "bad": 0.363
+    },
+    {
+     "id": "B7",
+     "score": 0.823,
+     "same": 0.012,
+     "bad": 0.03
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new47",
+   "split": "test2",
+   "label": "N",
+   "clause": "每月最後一個週日進行全棟大掃除。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A3",
+     "score": 0.81,
+     "same": 0.146,
+     "bad": 0.089
+    },
+    {
+     "id": "A9-4",
+     "score": 0.797,
+     "same": 0.008,
+     "bad": 0.038
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new48",
+   "split": "test2",
+   "label": "N",
+   "clause": "電視第四臺頻道由出租人選定。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.843,
+     "same": 0.027,
+     "bad": 0.133
+    },
+    {
+     "id": "B4",
+     "score": 0.842,
+     "same": 0.012,
+     "bad": 0.008
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new49",
+   "split": "test2",
+   "label": "N",
+   "clause": "走廊鞋櫃每戶限用兩格。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.846,
+     "same": 0.054,
+     "bad": 0.056
+    },
+    {
+     "id": "A9-4",
+     "score": 0.842,
+     "same": 0.008,
+     "bad": 0.012
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new50",
+   "split": "test2",
+   "label": "N",
+   "clause": "承租人不得於深夜演奏樂器。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B4",
+     "score": 0.898,
+     "same": 0.297,
+     "bad": 0.091
+    },
+    {
+     "id": "B10",
+     "score": 0.897,
+     "same": 0.407,
+     "bad": 0.165
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new51",
+   "split": "test2",
+   "label": "N",
+   "clause": "浴室不得沖洗染髮劑。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B10",
+     "score": 0.854,
+     "same": 0.05,
+     "bad": 0.025
+    },
+    {
+     "id": "B4",
+     "score": 0.848,
+     "same": 0.113,
+     "bad": 0.025
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new52",
+   "split": "test2",
+   "label": "N",
+   "clause": "住戶群組請勿張貼廣告訊息。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B10",
+     "score": 0.828,
+     "same": 0.124,
+     "bad": 0.022
+    },
+    {
+     "id": "B3",
+     "score": 0.82,
+     "same": 0.123,
+     "bad": 0.067
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new53",
+   "split": "test2",
+   "label": "N",
+   "clause": "曬衣桿使用後請歸回原位。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.821,
+     "same": 0.338,
+     "bad": 0.554
+    },
+    {
+     "id": "B1",
+     "score": 0.816,
+     "same": 0.228,
+     "bad": 0.248
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "N",
+   "two_few": "V",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new54",
+   "split": "test2",
+   "label": "N",
+   "clause": "房間備有滅火器一支，置於門後。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.807,
+     "same": 0.008,
+     "bad": 0.002
+    },
+    {
+     "id": "A8-1",
+     "score": 0.805,
+     "same": 0.036,
+     "bad": 0.003
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new55",
+   "split": "test2",
+   "label": "N",
+   "clause": "訪客應於晚間十一點前離開。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A3",
+     "score": 0.828,
+     "same": 0.16,
+     "bad": 0.099
+    },
+    {
+     "id": "A1",
+     "score": 0.827,
+     "same": 0.083,
+     "bad": 0.066
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new56",
+   "split": "test2",
+   "label": "N",
+   "clause": "出租人贈送承租人入住禮盒一份。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.872,
+     "same": 0.005,
+     "bad": 0.004
+    },
+    {
+     "id": "A9-4",
+     "score": 0.868,
+     "same": 0.006,
+     "bad": 0.007
+    }
+   ],
+   "no_rag": "O",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new57",
+   "split": "test2",
+   "label": "N",
+   "clause": "公用冰箱內之食物請標示姓名與日期。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B1",
+     "score": 0.832,
+     "same": 0.114,
+     "bad": 0.254
+    },
+    {
+     "id": "B2",
+     "score": 0.827,
+     "same": 0.199,
+     "bad": 0.415
+    }
+   ],
+   "no_rag": "N",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new58",
+   "split": "test2",
+   "label": "N",
+   "clause": "本棟禁止餵食流浪動物。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.837,
+     "same": 0.091,
+     "bad": 0.367
+    },
+    {
+     "id": "B10",
+     "score": 0.829,
+     "same": 0.013,
+     "bad": 0.006
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new59",
+   "split": "test2",
+   "label": "N",
+   "clause": "床墊由出租人每三年更新一次。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.869,
+     "same": 0.02,
+     "bad": 0.014
+    },
+    {
+     "id": "A3",
+     "score": 0.866,
+     "same": 0.162,
+     "bad": 0.144
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  },
+  {
+   "id": "new60",
+   "split": "test2",
+   "label": "N",
+   "clause": "承租人應於離開房間時隨手關燈。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.843,
+     "same": 0.09,
+     "bad": 0.029
+    },
+    {
+     "id": "A14-2",
+     "score": 0.836,
+     "same": 0.016,
+     "bad": 0.03
+    }
+   ],
+   "no_rag": "V",
+   "one_question": "N",
+   "two_few": "N",
+   "no_ban_list": "N",
+   "final": "N"
+  }
+ ]
+}

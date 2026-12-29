@@ -1,0 +1,223 @@
+{
+ "grid": [
+  {
+   "chunk": "point",
+   "chunks": 31,
+   "k": 1,
+   "V": 6,
+   "O": 5,
+   "N": 10,
+   "total": 21,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 15,
+   "chars": 63
+  },
+  {
+   "chunk": "point",
+   "chunks": 31,
+   "k": 2,
+   "V": 8,
+   "O": 7,
+   "N": 10,
+   "total": 25,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 17,
+   "chars": 128
+  },
+  {
+   "chunk": "point",
+   "chunks": 31,
+   "k": 3,
+   "V": 8,
+   "O": 6,
+   "N": 10,
+   "total": 24,
+   "n": 30,
+   "false_alarm": 2,
+   "hit": 18,
+   "chars": 180
+  },
+  {
+   "chunk": "point",
+   "chunks": 31,
+   "k": 5,
+   "V": 8,
+   "O": 7,
+   "N": 10,
+   "total": 25,
+   "n": 30,
+   "false_alarm": 2,
+   "hit": 19,
+   "chars": 293
+  },
+  {
+   "chunk": "para",
+   "chunks": 55,
+   "k": 1,
+   "V": 7,
+   "O": 8,
+   "N": 10,
+   "total": 25,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 16,
+   "chars": 36
+  },
+  {
+   "chunk": "para",
+   "chunks": 55,
+   "k": 2,
+   "V": 8,
+   "O": 9,
+   "N": 10,
+   "total": 27,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 19,
+   "chars": 71
+  },
+  {
+   "chunk": "para",
+   "chunks": 55,
+   "k": 3,
+   "V": 8,
+   "O": 9,
+   "N": 10,
+   "total": 27,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 19,
+   "chars": 111
+  },
+  {
+   "chunk": "para",
+   "chunks": 55,
+   "k": 5,
+   "V": 8,
+   "O": 9,
+   "N": 8,
+   "total": 25,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 19,
+   "chars": 198
+  },
+  {
+   "chunk": "sent",
+   "chunks": 74,
+   "k": 1,
+   "V": 5,
+   "O": 8,
+   "N": 9,
+   "total": 22,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 14,
+   "chars": 28
+  },
+  {
+   "chunk": "sent",
+   "chunks": 74,
+   "k": 2,
+   "V": 6,
+   "O": 9,
+   "N": 9,
+   "total": 24,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 17,
+   "chars": 53
+  },
+  {
+   "chunk": "sent",
+   "chunks": 74,
+   "k": 3,
+   "V": 7,
+   "O": 9,
+   "N": 9,
+   "total": 25,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 19,
+   "chars": 85
+  },
+  {
+   "chunk": "sent",
+   "chunks": 74,
+   "k": 5,
+   "V": 8,
+   "O": 9,
+   "N": 8,
+   "total": 25,
+   "n": 30,
+   "false_alarm": 1,
+   "hit": 19,
+   "chars": 148
+  }
+ ],
+ "best": {
+  "chunk": "para",
+  "chunks": 55,
+  "k": 2,
+  "V": 8,
+  "O": 9,
+  "N": 10,
+  "total": 27,
+  "n": 30,
+  "false_alarm": 1,
+  "hit": 19,
+  "chars": 71
+ },
+ "baselines": {
+  "no_rag": {
+   "V": 5,
+   "O": 10,
+   "N": 0,
+   "total": 15,
+   "n": 30,
+   "false_alarm": 5,
+   "matrix": {
+    "VO": 5,
+    "VV": 5,
+    "OO": 10,
+    "NV": 5,
+    "NO": 5
+   }
+  },
+  "one_question": {
+   "V": 8,
+   "O": 6,
+   "N": 6,
+   "total": 20,
+   "n": 30,
+   "false_alarm": 8,
+   "matrix": {
+    "VV": 8,
+    "VO": 2,
+    "OO": 6,
+    "OV": 4,
+    "NV": 4,
+    "NN": 6
+   }
+  },
+  "two_questions": {
+   "V": 6,
+   "O": 9,
+   "N": 9,
+   "total": 24,
+   "n": 30,
+   "false_alarm": 1,
+   "matrix": {
+    "VV": 6,
+    "VN": 1,
+    "VO": 3,
+    "OO": 9,
+    "OV": 1,
+    "NO": 1,
+    "NN": 9
+   }
+  }
+ }
+}

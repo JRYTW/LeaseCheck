@@ -1,0 +1,7 @@
+torch
+numpy
+transformers==5.17.*
+sentence-transformers==6.0.*
+gradio==6.27.*
+accelerate
+bitsandbytes  # 只有 4-bit 測試（--int4）會用到

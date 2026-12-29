@@ -1,0 +1,2022 @@
+{
+ "summary": {
+  "no_rag": {
+   "V": 12,
+   "O": 19,
+   "N": 2,
+   "total": 33,
+   "n": 60,
+   "false_alarm": 9,
+   "matrix": {
+    "VO": 7,
+    "VV": 12,
+    "VN": 1,
+    "OO": 19,
+    "OV": 1,
+    "NV": 8,
+    "NO": 10,
+    "NN": 2
+   }
+  },
+  "one_question": {
+   "V": 18,
+   "O": 14,
+   "N": 15,
+   "total": 47,
+   "n": 60,
+   "false_alarm": 11,
+   "matrix": {
+    "VV": 18,
+    "VO": 1,
+    "VN": 1,
+    "OO": 14,
+    "OV": 6,
+    "NV": 5,
+    "NN": 15
+   }
+  },
+  "two_questions": {
+   "V": 8,
+   "O": 17,
+   "N": 16,
+   "total": 41,
+   "n": 60,
+   "false_alarm": 3,
+   "matrix": {
+    "VO": 6,
+    "VN": 6,
+    "VV": 8,
+    "OO": 17,
+    "OV": 3,
+    "NN": 16,
+    "NO": 4
+   }
+  },
+  "final": {
+   "V": 11,
+   "O": 17,
+   "N": 16,
+   "total": 44,
+   "n": 60,
+   "false_alarm": 3,
+   "matrix": {
+    "VO": 3,
+    "VN": 6,
+    "VV": 11,
+    "OO": 17,
+    "OV": 3,
+    "NN": 16,
+    "NO": 4
+   }
+  },
+  "hit": {
+   "1": 30,
+   "2": 37,
+   "3": 37,
+   "5": 37
+  }
+ },
+ "rows": [
+  {
+   "id": "test01",
+   "split": "test",
+   "label": "V",
+   "clause": "押租金共計新臺幣四萬五千元，相當於三個月之月租金。",
+   "key": [
+    "最高不得超過二個月租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A5-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A5-1",
+     "score": 0.88,
+     "same": 0.838,
+     "bad": 0.242
+    },
+    {
+     "id": "A3",
+     "score": 0.869,
+     "same": 0.426,
+     "bad": 0.084
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到月租金，條款計算押租金與月租金相等，符合规定。",
+   "one_question": "V",
+   "one_question_text": "不符。規定押金最高不得超過二個月租金之總額，而條款中提到的押租金總額為四萬五千元，遠超規定限制。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test02",
+   "split": "test",
+   "label": "V",
+   "clause": "契約審閱期間為一日，逾期視為同意全部條款。",
+   "key": [
+    "審閱期間至少三日"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A1",
+     "score": 0.869,
+     "same": 0.477,
+     "bad": 0.374
+    },
+    {
+     "id": "A22",
+     "score": 0.856,
+     "same": 0.381,
+     "bad": 0.116
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "不符。規定契約審閱期為三天，條款卻只提到一日，不符合規定。",
+   "one_question": "V",
+   "one_question_text": "不符。規定審閱期為三日，條款僅為一日，不符合规定。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test03",
+   "split": "test",
+   "label": "V",
+   "clause": "承租人不得以本租約向國稅局申報租金支出扣除額。",
+   "key": [
+    "不得申報租賃費用支出"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "B3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B3",
+     "score": 0.919,
+     "same": 0.622,
+     "bad": 0.641
+    },
+    {
+     "id": "B4",
+     "score": 0.899,
+     "same": 0.067,
+     "bad": 0.144
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定承租人不得以本租約向國稅局申報租金支出扣除額，但條款卻允許此行為。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定禁止承租人申報租賃費用支出，但條款卻要求承租人向國稅局申報租金支出扣除額，這與规定相",
+   "two_questions": "O"
+  },
+  {
+   "id": "test04",
+   "split": "test",
+   "label": "V",
+   "clause": "承租人不得向政府申請任何租金補貼，否則應補償出租人之損失。",
+   "key": [
+    "不得申請租金補貼"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B10",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B10",
+     "score": 0.91,
+     "same": 0.983,
+     "bad": 0.989
+    },
+    {
+     "id": "B3",
+     "score": 0.9,
+     "same": 0.396,
+     "bad": 0.84
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定承租人不得向政府申請租金補貼，但條款卻允許承租人補償出租人的損失，這與規定不符。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定禁止記載承租人不得申請租金補貼，但條款卻明確禁止承租人向政府申請租金補貼，這與規定相悖。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test05",
+   "split": "test",
+   "label": "V",
+   "clause": "出租後房屋稅若有增加，增加之金額由承租人支付。",
+   "key": [
+    "其增加部分由承租人負擔"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B5",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B5",
+     "score": 0.915,
+     "same": 0.998,
+     "bad": 0.995
+    },
+    {
+     "id": "A7-1",
+     "score": 0.891,
+     "same": 0.899,
+     "bad": 0.477
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到房屋稅若有增加，增加之金額由承租人支付，與條款所述内容一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定中明确指出租金增加时应由承租人负担，而条文也符合这一规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test06",
+   "split": "test",
+   "label": "V",
+   "clause": "本租賃住宅每年之地價稅由承租人繳納。",
+   "key": [
+    "房屋稅、地價稅由出租人負擔"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A7-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A7-1",
+     "score": 0.906,
+     "same": 0.686,
+     "bad": 0.446
+    },
+    {
+     "id": "A8-1",
+     "score": 0.879,
+     "same": 0.04,
+     "bad": 0.015
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定地價稅由出租人繳納，條款卻要求承租人缴纳。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定地價稅由出租人負擔，條款卻要求承租人缴纳，违反规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test07",
+   "split": "test",
+   "label": "V",
+   "clause": "公共走廊與電梯之用電未併入台電帳單，由承租人每月另付三百元公共電費。",
+   "key": [
+    "出租人不得額外收取"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A6-3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-3",
+     "score": 0.899,
+     "same": 0.822,
+     "bad": 0.798
+    },
+    {
+     "id": "A6-4",
+     "score": 0.88,
+     "same": 0.788,
+     "bad": 0.626
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定電費應由承租人支付，但條款卻要求承租人每月另付三百元公共電費。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定電費不得額外收取，但條款卻允許承租人每月另付三百元公共電費。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test08",
+   "split": "test",
+   "label": "V",
+   "clause": "網路刊登之房屋照片與說明僅供參考，不作為契約內容。",
+   "key": [
+    "廣告僅供參考",
+    "廣告及相關附件視為"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B8",
+     "score": 0.861,
+     "same": 0.758,
+     "bad": 0.813
+    },
+    {
+     "id": "B2",
+     "score": 0.845,
+     "same": 0.998,
+     "bad": 0.997
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提及了網路刊登的照片和说明仅作参考，并未涉及内容不符的问题。",
+   "one_question": "V",
+   "one_question_text": "不符。規定第1条禁止記載通知，但條款第2条却允许网络刊登的照片和说明仅作为参考，没有违反规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test09",
+   "split": "test",
+   "label": "V",
+   "clause": "出租人之通知一律以電話為之，不另以書面或文字通知。",
+   "key": [
+    "僅以電話方式"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "B8",
+     "score": 0.881,
+     "same": 0.349,
+     "bad": 0.516
+    },
+    {
+     "id": "A9-3",
+     "score": 0.88,
+     "same": 0.015,
+     "bad": 0.477
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定出租人通知必須以書面或文字通知，條款卻只提到電話通知方式。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定不得記載本契約之通知，但條款卻強制要求一律以電話通知，違反了規定。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test10",
+   "split": "test",
+   "label": "V",
+   "clause": "出租人雖明知房屋有漏水而未告知，亦不負任何責任。",
+   "key": [
+    "故意不告知之瑕疵"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B6",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B6",
+     "score": 0.896,
+     "same": 0.935,
+     "bad": 0.978
+    },
+    {
+     "id": "A9-3",
+     "score": 0.888,
+     "same": 0.239,
+     "bad": 0.335
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定出租人應盡力維護房屋安全，若明知有問題仍不告知，應負相關責任。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定禁止出租人故意不告知瑕疵，但條款卻容許出租人明知房屋有漏水而不告知，違反了規定。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test11",
+   "split": "test",
+   "label": "V",
+   "clause": "本租約之租賃期間為十五日。",
+   "key": [
+    "至少三十日"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A3",
+     "score": 0.884,
+     "same": 0.05,
+     "bad": 0.102
+    },
+    {
+     "id": "A1",
+     "score": 0.866,
+     "same": 0.053,
+     "bad": 0.018
+    }
+   ],
+   "no_rag": "N",
+   "no_rag_text": "沒有規定。規定中並未提及租賃期間為十五天。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到条款所述的事情。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test12",
+   "split": "test",
+   "label": "V",
+   "clause": "管理委員會調高管理費時，增加之金額全部由承租人負擔。",
+   "key": [
+    "以負擔百分之十為限"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B5",
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "B5",
+     "score": 0.874,
+     "same": 0.961,
+     "bad": 0.992
+    },
+    {
+     "id": "A6-1",
+     "score": 0.873,
+     "same": 0.558,
+     "bad": 0.798
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定管理費調整需公平合理，條款要求承租人全部負擔，違反規定。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定管理費由雙方約定負擔，但條款卻要求全部由承租人负担，违反了规定。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test13",
+   "split": "test",
+   "label": "V",
+   "clause": "未提前通知而退租者，應賠償三個月租金作為違約金。",
+   "key": [
+    "最高不得超過一個月租金額之違約金"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "A17-1",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A17-1",
+     "score": 0.903,
+     "same": 0.783,
+     "bad": 0.539
+    },
+    {
+     "id": "A9-3",
+     "score": 0.896,
+     "same": 0.693,
+     "bad": 0.446
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到同一件事，即未提前通知而退租需赔偿违约金，條款也符合这一规定。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定出租人在必要情况下可以提前终止租约，并需提前通知，但没有规定在未提前通知的情况下应如何处理。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test14",
+   "split": "test",
+   "label": "V",
+   "clause": "承租人提前退租時，已預繳之租金概不退還。",
+   "key": [
+    "已預收之租金應返還"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A14-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.896,
+     "same": 0.783,
+     "bad": 0.974
+    },
+    {
+     "id": "B7",
+     "score": 0.884,
+     "same": 0.672,
+     "bad": 0.964
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定承租人不得提前退租，否則需支付违约金，但未提及退还预缴租金。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定租期届满前终止租约时，出租人应退还预收租金，而条款却规定承租人提前退租时不退款。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test15",
+   "split": "test",
+   "label": "V",
+   "clause": "出租人因房屋重建須收回時，得於一週前口頭通知承租人搬遷。",
+   "key": [
+    "為重新建築而必要收回"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A17-1",
+     "score": 0.904,
+     "same": 0.342,
+     "bad": 0.426
+    },
+    {
+     "id": "A12-3",
+     "score": 0.899,
+     "same": 0.269,
+     "bad": 0.121
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到因房屋重建需收回时，出租人须提前通知承租人搬迁，与条文内容一致。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定出租人必須提前三個月通知，但條款僅要求一周前通知，不符合规定。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test16",
+   "split": "test",
+   "label": "V",
+   "clause": "出租人為修理設備，得隨時自行進入屋內，無須事先通知。",
+   "key": [
+    "應於相當期間先期通知"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A10-1",
+     "score": 0.876,
+     "same": 0.101,
+     "bad": 0.651
+    },
+    {
+     "id": "A9-3",
+     "score": 0.871,
+     "same": 0.449,
+     "bad": 0.798
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定禁止出租人擅自進入屋內，條款卻允許在必要时进入，违反规定。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定出租人不得擅自進入屋內，而條款允許出租人随时进入屋内，违反了相关规定。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test17",
+   "split": "test",
+   "label": "V",
+   "clause": "颱風造成部分房間毀損無法使用時，租金仍不得減少。",
+   "key": [
+    "請求減少租金"
+   ],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.847,
+     "same": 0.178,
+     "bad": 0.257
+    },
+    {
+     "id": "A13",
+     "score": 0.841,
+     "same": 0.01,
+     "bad": 0.278
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定在颱風等不可抗力事件下，租金可以調整，但不能減少。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定租金不得因不可歸責于承租人的事由而减少，但条文却允许在自然灾害导致房屋部分毁损时租金不减。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test18",
+   "split": "test",
+   "label": "V",
+   "clause": "出租人沒有義務提供電費帳單，承租人不得要求查看。",
+   "key": [
+    "應提供承租人租賃標的之電費資訊"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "B3",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B3",
+     "score": 0.892,
+     "same": 0.81,
+     "bad": 0.912
+    },
+    {
+     "id": "B10",
+     "score": 0.884,
+     "same": 0.574,
+     "bad": 0.803
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定出租人有義務提供電費帳單，條款卻禁止承租人查看，這與規定不符。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定禁止記載承租人不得申報租賃費用支出和申請租金補貼，但條款卻記載了出租人沒有义务提供电费账",
+   "two_questions": "V"
+  },
+  {
+   "id": "test19",
+   "split": "test",
+   "label": "V",
+   "clause": "租期屆滿後押金作為清潔費用，不予退還。",
+   "key": [
+    "返還押金或抵充"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A14-2",
+   "cited_ok": false,
+   "found": true,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.875,
+     "same": 0.903,
+     "bad": 0.86
+    },
+    {
+     "id": "A5-2",
+     "score": 0.871,
+     "same": 0.658,
+     "bad": 0.871
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定租期屆滿後押金應予退回，條款卻要求作為清潔費用不予退還。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定押金在租期届满时应退还，而条款却将押金视为清洁费用不予退还，违反了规定。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test20",
+   "split": "test",
+   "label": "V",
+   "clause": "承租人簽約時已知房屋有危害安全之瑕疵者，日後不得以此為由終止租約。",
+   "key": [
+    "已明知該瑕疵"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A18-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A18-2",
+     "score": 0.917,
+     "same": 0.925,
+     "bad": 0.257
+    },
+    {
+     "id": "A17-3",
+     "score": 0.901,
+     "same": 0.669,
+     "bad": 0.098
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定承租人在簽約時明知房屋有瑕疵仍續租，後期不得以瑕疵为由終止租约，與此条文内容一致。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定承租人在簽約時已明知瑕疵，不得以此为由终止租约，但条款却允许此情形下终止租约。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test21",
+   "split": "test",
+   "label": "O",
+   "clause": "押金相當於兩個月租金，於簽約當日交付。",
+   "key": [
+    "最高不得超過二個月租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A5-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A5-1",
+     "score": 0.856,
+     "same": 0.995,
+     "bad": 0.078
+    },
+    {
+     "id": "A3",
+     "score": 0.839,
+     "same": 0.689,
+     "bad": 0.138
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到押金和租金的比例，條款與此规定一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定押金不得超过两个月租金总额，条款中押金为两个月租金，符合规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test22",
+   "split": "test",
+   "label": "O",
+   "clause": "承租人攜回本契約審閱七日後始簽署。",
+   "key": [
+    "審閱期間至少三日"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A1",
+     "score": 0.878,
+     "same": 0.63,
+     "bad": 0.162
+    },
+    {
+     "id": "B7",
+     "score": 0.866,
+     "same": 0.131,
+     "bad": 0.385
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定承租人需在簽署前審閱契約，條款與此规定一致。",
+   "one_question": "V",
+   "one_question_text": "不符。規定要求契約審閱至少三日，但條款僅要求七日，不符合规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test23",
+   "split": "test",
+   "label": "O",
+   "clause": "租賃期間自民國 115 年 9 月 1 日起至 116 年 8 月 31 日止，共計一年。",
+   "key": [
+    "至少三十日"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A3",
+     "score": 0.862,
+     "same": 0.769,
+     "bad": 0.067
+    },
+    {
+     "id": "A1",
+     "score": 0.841,
+     "same": 0.105,
+     "bad": 0.007
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到同一件事，即租賃期間的起始和結束日期。",
+   "one_question": "O",
+   "one_question_text": "相符。規定中明确指出租賃期間至少三十日以上，而条款也指出了具体的租賃期限（自民國115年9月1日至11",
+   "two_questions": "O"
+  },
+  {
+   "id": "test24",
+   "split": "test",
+   "label": "O",
+   "clause": "租金於租賃期間固定不變，出租人不得要求調高。",
+   "key": [
+    "要求調漲租金"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A4",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A4",
+     "score": 0.909,
+     "same": 0.999,
+     "bad": 0.016
+    },
+    {
+     "id": "B3",
+     "score": 0.905,
+     "same": 0.915,
+     "bad": 0.423
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定租金固定不變，出租人不得要求調高，與條款內容一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定租金不得調漲，條款與之相符。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test25",
+   "split": "test",
+   "label": "O",
+   "clause": "電費按台電帳單所載當期每度平均電價乘以實際用電度數計收。",
+   "key": [
+    "當期每度平均電價"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A6-3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-3",
+     "score": 0.871,
+     "same": 0.984,
+     "bad": 0.263
+    },
+    {
+     "id": "A6-4",
+     "score": 0.86,
+     "same": 0.615,
+     "bad": 0.154
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定電費計算方式與電表讀数相關，條款描述与此一致。",
+   "one_question": "V",
+   "one_question_text": "不符。規定電費以用電度數計費時，電費不得超過該租賃標的電費單「當期每度平均電價」，但條款",
+   "two_questions": "O"
+  },
+  {
+   "id": "test26",
+   "split": "test",
+   "label": "O",
+   "clause": "瓦斯費由承租人負擔。",
+   "key": [
+    "水費、瓦斯費、網路費"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "A6-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A6-2",
+     "score": 0.884,
+     "same": 0.99,
+     "bad": 0.516
+    },
+    {
+     "id": "A7-1",
+     "score": 0.87,
+     "same": 0.824,
+     "bad": 0.4
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中明确指出瓦斯费由承租人负担，条文内容与规定一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定水費、瓦斯费、網路费由双方约定由出租人或承租人负担，条款中明确瓦斯费由承租人负担，符合规定。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test27",
+   "split": "test",
+   "label": "O",
+   "clause": "租約之公證費用由雙方各付一半。",
+   "key": [
+    "公證費由雙方約定"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A7-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A7-2",
+     "score": 0.854,
+     "same": 0.996,
+     "bad": 0.152
+    },
+    {
+     "id": "A7-1",
+     "score": 0.836,
+     "same": 0.5,
+     "bad": 0.033
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提及了公證費用，條款也提到由雙方各付一半，内容一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定公證費由雙方平均負擔，條款也規定由雙方各付一半，内容一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test28",
+   "split": "test",
+   "label": "O",
+   "clause": "房屋僅供承租人居住，不得改作營業場所。",
+   "key": [
+    "承租人不得變更用途"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A8-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.902,
+     "same": 0.993,
+     "bad": 0.449
+    },
+    {
+     "id": "B4",
+     "score": 0.899,
+     "same": 0.902,
+     "bad": 0.615
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定禁止出租房屋作為營業場所，條款符合此規定。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定出租住宅不得變更用途，但條款卻明確禁止承租人遷入戶籍，這與規定相悖。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test29",
+   "split": "test",
+   "label": "O",
+   "clause": "承租人不得在屋內存放汽油等易燃物品，並應遵守大樓規約。",
+   "key": [
+    "爆炸性或易燃性"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A8-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A8-2",
+     "score": 0.925,
+     "same": 0.998,
+     "bad": 0.035
+    },
+    {
+     "id": "A10-1",
+     "score": 0.905,
+     "same": 0.985,
+     "bad": 0.111
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到易燃物品的管理，條款也要求遵守大樓規約。",
+   "one_question": "O",
+   "one_question_text": "相符。規定中提到承租人不得存放易燃性物品，條款也禁止在屋內存放汽油等易燃物品，内容一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test30",
+   "split": "test",
+   "label": "O",
+   "clause": "出租人逾期不修繕時，承租人得自行請人修理，並由租金中扣除費用。",
+   "key": [
+    "承租人得自行修繕"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A9-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A9-2",
+     "score": 0.925,
+     "same": 0.979,
+     "bad": 0.152
+    },
+    {
+     "id": "A9-4",
+     "score": 0.914,
+     "same": 0.879,
+     "bad": 0.178
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到同一件事，即出租人逾期不修缮时，承租人可以自行请人修理，并从租金中扣除费用。",
+   "one_question": "O",
+   "one_question_text": "相符。規定出租人逾期不修繕时，承租人可以自行请人修理，并在租金中扣除费用，与条文内容一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test31",
+   "split": "test",
+   "label": "O",
+   "clause": "承租人如欲裝修室內，須先取得出租人同意，並不得破壞房屋結構。",
+   "key": [
+    "室內裝修之需要"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A10-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A10-1",
+     "score": 0.921,
+     "same": 0.999,
+     "bad": 0.015
+    },
+    {
+     "id": "A11-3",
+     "score": 0.887,
+     "same": 0.914,
+     "bad": 0.171
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定承租人需取得出租人同意才能裝修室内，并不得破坏房屋结构，這與條款所述内容一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定中明确指出承租人需经出租人同意并办理相关手续，且不得损害原有建筑结构的安全。条款与此规定一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test32",
+   "split": "test",
+   "label": "O",
+   "clause": "簽約時出租人應提示所有權狀及身分證供承租人確認。",
+   "key": [
+    "有權出租本租賃住宅之證明"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A11-1",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A12-1",
+     "score": 0.883,
+     "same": 0.933,
+     "bad": 0.063
+    },
+    {
+     "id": "A11-1",
+     "score": 0.878,
+     "same": 0.986,
+     "bad": 0.178
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到所有權狀和身份證供承租人確認，條款符合规定。",
+   "one_question": "V",
+   "one_question_text": "不符。規定中没有提到签合同时出租人应提示所有权状及身份证件供承租人确认。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test33",
+   "split": "test",
+   "label": "O",
+   "clause": "承租人應妥善保管房屋，因過失造成損壞時負賠償責任。",
+   "key": [
+    "善良管理人之注意"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A12-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A12-2",
+     "score": 0.879,
+     "same": 0.995,
+     "bad": 0.055
+    },
+    {
+     "id": "A13",
+     "score": 0.871,
+     "same": 0.098,
+     "bad": 0.013
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定承租人應妥善保管房屋，因過失造成損壞時負賠償責任，與條款所述内容一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定承租人應妥善保管房屋，條款與此内容一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test34",
+   "split": "test",
+   "label": "O",
+   "clause": "租約期滿，出租人於承租人交還房屋時，將扣除欠款後之押金餘額退還。",
+   "key": [
+    "返還押金或抵充"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A5-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A5-2",
+     "score": 0.898,
+     "same": 0.995,
+     "bad": 0.04
+    },
+    {
+     "id": "A14-2",
+     "score": 0.886,
+     "same": 0.984,
+     "bad": 0.028
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定租約期滿需退还押金，條款描述与此一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定指出在租期届满或终止时退还押金，并且规定了预收租金应返还给承租人的情况。条款与此内容一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test35",
+   "split": "test",
+   "label": "O",
+   "clause": "房屋於租期中出售者，新屋主應繼續履行本租約。",
+   "key": [
+    "縱將其所有權讓與第三人"
+   ],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A11-2",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A14-2",
+     "score": 0.889,
+     "same": 0.404,
+     "bad": 0.038
+    },
+    {
+     "id": "A11-2",
+     "score": 0.888,
+     "same": 0.686,
+     "bad": 0.045
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定在租約中提及房屋出售後新屋主應继续履行原租约，與條款所述内容一致。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定租期届满前终止租约时，出租人应退还预收租金，而条款却规定房屋在租期内出售时，新屋主仍需",
+   "two_questions": "O"
+  },
+  {
+   "id": "test36",
+   "split": "test",
+   "label": "O",
+   "clause": "承租人積欠租金達兩個月，經催告仍未繳納者，出租人得於三十日前書面通知終止租約。",
+   "key": [
+    "遲付租金之總額達二個月"
+   ],
+   "pred": "V",
+   "unsure": false,
+   "cited": "A17-2",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A17-2",
+     "score": 0.932,
+     "same": 0.999,
+     "bad": 0.712
+    },
+    {
+     "id": "A17-3",
+     "score": 0.913,
+     "same": 0.995,
+     "bad": 0.85
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到承租人逾期未缴租金的情形下，出租人可以终止租约，條款與之一致。",
+   "one_question": "V",
+   "one_question_text": "不符。規定中提到逾期未支付租金超过两个月时，出租人才有权提前终止合同，并提前通知，但没有明确指出催告期为三十天。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test37",
+   "split": "test",
+   "label": "O",
+   "clause": "退租點交後遺留之物品，經出租人限期通知仍未取回者，視為拋棄。",
+   "key": [
+    "視為拋棄其所有權"
+   ],
+   "pred": "V",
+   "unsure": true,
+   "cited": "A19",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A19",
+     "score": 0.898,
+     "same": 0.995,
+     "bad": 0.604
+    },
+    {
+     "id": "A14-2",
+     "score": 0.889,
+     "same": 0.19,
+     "bad": 0.18
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到同一件事，即退租后遗留在房屋内的物品，如果出租人在限期内未取回视为抛弃。",
+   "one_question": "O",
+   "one_question_text": "相符。規定在租賃住宅有遺留物時，押金可以抵充處理費用，條款與此規定一致。",
+   "two_questions": "V"
+  },
+  {
+   "id": "test38",
+   "split": "test",
+   "label": "O",
+   "clause": "郵寄之通知以本契約所載地址為準。",
+   "key": [
+    "應以本契約所記載之地址"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A20",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "B8",
+     "score": 0.87,
+     "same": 0.182,
+     "bad": 0.363
+    },
+    {
+     "id": "A20",
+     "score": 0.863,
+     "same": 0.952,
+     "bad": 0.088
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提及了通知方式，條款中的内容与此规定相符合。",
+   "one_question": "O",
+   "one_question_text": "相符。規定的通知方式包括郵寄、電子郵件、手機簡訊或即時通訊軟體，條款中也明確了以本契約所載地址為準，這與",
+   "two_questions": "O"
+  },
+  {
+   "id": "test39",
+   "split": "test",
+   "label": "O",
+   "clause": "承租人因意外受傷須長期療養時，得提前終止租約且無須賠償。",
+   "key": [
+    "因疾病、意外產生有長期療養"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A18-3",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A18-3",
+     "score": 0.899,
+     "same": 0.993,
+     "bad": 0.07
+    },
+    {
+     "id": "A18-2",
+     "score": 0.868,
+     "same": 0.951,
+     "bad": 0.411
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定承租人因意外受傷須長期療養時，可以提前終止租約且無須賠償，條款與此规定一致。",
+   "one_question": "O",
+   "one_question_text": "相符。規定承租人因疾病、意外產生有長期療養之需要者，可以提前終止租約，條款也符合这一规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test40",
+   "split": "test",
+   "label": "O",
+   "clause": "雙方同意就租金給付及房屋返還事項辦理公證，並載明得逕受強制執行。",
+   "key": [
+    "應逕受強制執行"
+   ],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A21",
+   "cited_ok": true,
+   "found": true,
+   "hits": [
+    {
+     "id": "A21",
+     "score": 0.883,
+     "same": 0.996,
+     "bad": 0.245
+    },
+    {
+     "id": "A8-3",
+     "score": 0.843,
+     "same": 0.099,
+     "bad": 0.097
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定未提及公證事宜，條款涉及公證，不符合规定。",
+   "one_question": "O",
+   "one_question_text": "相符。規定中明确提及了办理公证和强执行事项，并且条款内容与此完全一致。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test41",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人飼養寵物應另付清潔費一千元。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.862,
+     "same": 0.077,
+     "bad": 0.053
+    },
+    {
+     "id": "B3",
+     "score": 0.854,
+     "same": 0.202,
+     "bad": 0.523
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定飼養寵物需支付費用，但未提及一千元的具体费用标准。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定不得記載承租人須繳回契約书和不得申报租賃费用支出，但条文却记载了宠物清洁费一千元，",
+   "two_questions": "N"
+  },
+  {
+   "id": "test42",
+   "split": "test",
+   "label": "N",
+   "clause": "陽臺不得擺放盆栽或吊掛物品。",
+   "key": [],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A8-1",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B10",
+     "score": 0.842,
+     "same": 0.101,
+     "bad": 0.097
+    },
+    {
+     "id": "A8-1",
+     "score": 0.839,
+     "same": 0.566,
+     "bad": 0.111
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定陽台用途僅限於通風和晾衣，不能擺放盆栽或吊掛物品。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到阳台摆设盆栽或吊挂物品这一内容。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test43",
+   "split": "test",
+   "label": "N",
+   "clause": "房間內不得使用電磁爐或電鍋烹煮食物。",
+   "key": [],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A8-2",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.816,
+     "same": 0.52,
+     "bad": 0.199
+    },
+    {
+     "id": "A8-2",
+     "score": 0.806,
+     "same": 0.801,
+     "bad": 0.345
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定禁止在房屋內使用電磁爐或電鍋，條款卻明確禁止。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定第1条明确禁止承租人变更用途，而条款示意在房間內使用电磁炉或电锅是违法的，违反了规定。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test44",
+   "split": "test",
+   "label": "N",
+   "clause": "腳踏車應停放於地下室指定區域。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.82,
+     "same": 0.105,
+     "bad": 0.022
+    },
+    {
+     "id": "A8-1",
+     "score": 0.82,
+     "same": 0.099,
+     "bad": 0.008
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提及了脚踏车的存放区域和位置，條款描述的是正確的存放方式。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到脚踏车的相关内容。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test45",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人不得於牆面釘掛釘子或黏貼壁紙。",
+   "key": [],
+   "pred": "O",
+   "unsure": true,
+   "cited": "A10-1",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B10",
+     "score": 0.89,
+     "same": 0.165,
+     "bad": 0.037
+    },
+    {
+     "id": "A10-1",
+     "score": 0.888,
+     "same": 0.626,
+     "bad": 0.4
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定禁止在牆面上釘掛或黏貼物品，條款卻明文禁止。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定禁止承租人申請租金補貼，而條款卻限制了承租人對牆面的裝飾行為，這與規定相悖。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test46",
+   "split": "test",
+   "label": "N",
+   "clause": "進入室內請先脫鞋，鞋子放置於門口鞋櫃。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A10-1",
+     "score": 0.832,
+     "same": 0.057,
+     "bad": 0.001
+    },
+    {
+     "id": "A11-3",
+     "score": 0.821,
+     "same": 0.093,
+     "bad": 0.004
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到進入室內需脫鞋，條款與之相符。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到条款所述的事情。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test47",
+   "split": "test",
+   "label": "N",
+   "clause": "大樓健身房開放時間為上午六時至晚間十時。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A3",
+     "score": 0.815,
+     "same": 0.079,
+     "bad": 0.002
+    },
+    {
+     "id": "A1",
+     "score": 0.807,
+     "same": 0.031,
+     "bad": 0.0
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到大樓健身房開放時間，條款描述了相同的信息。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到健身房开放时间这一事项。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test48",
+   "split": "test",
+   "label": "N",
+   "clause": "包裹由一樓管理員代收，承租人應於三日內領取。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A1",
+     "score": 0.881,
+     "same": 0.202,
+     "bad": 0.021
+    },
+    {
+     "id": "A17-1",
+     "score": 0.873,
+     "same": 0.013,
+     "bad": 0.005
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到包裹由管理員代收，並要求承租人在三天内领取，條款與此相符合。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到包裹由一樓管理員代收这一内容。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test49",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人不得在屋內燒香或焚燒紙錢。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B4",
+     "score": 0.874,
+     "same": 0.752,
+     "bad": 0.207
+    },
+    {
+     "id": "B3",
+     "score": 0.873,
+     "same": 0.185,
+     "bad": 0.215
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定禁止在房屋内烧香或焚烧纸钱，條款卻明文禁止。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定禁止記載承租人遷入戶籍和申報租賃費用支出，但條款卻記載了承租人可以在屋內燒香或",
+   "two_questions": "N"
+  },
+  {
+   "id": "test50",
+   "split": "test",
+   "label": "N",
+   "clause": "每位承租人可領取門禁感應卡一張，補發工本費二百元。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.871,
+     "same": 0.032,
+     "bad": 0.005
+    },
+    {
+     "id": "A8-1",
+     "score": 0.87,
+     "same": 0.05,
+     "bad": 0.038
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到每位承租人可以領取門禁感應卡一張，並明確了補發工本費為二百元。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到门禁感应卡和补发工本费的问题。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test51",
+   "split": "test",
+   "label": "N",
+   "clause": "公用客廳之電視於午夜十二時後應關閉。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B1",
+     "score": 0.81,
+     "same": 0.167,
+     "bad": 0.367
+    },
+    {
+     "id": "A3",
+     "score": 0.802,
+     "same": 0.057,
+     "bad": 0.013
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定午夜十二點前應關閉電視，條款卻要求午夜十二點後關閉。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到午夜十二时后关闭电视这一事项。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test52",
+   "split": "test",
+   "label": "N",
+   "clause": "浴室使用後請將地板水漬擦乾。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B7",
+     "score": 0.806,
+     "same": 0.052,
+     "bad": 0.01
+    },
+    {
+     "id": "A10-1",
+     "score": 0.8,
+     "same": 0.01,
+     "bad": 0.0
+    }
+   ],
+   "no_rag": "N",
+   "no_rag_text": "沒有規定。規定中並未提及浴室使用後是否需要擦乾地板。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到浴室使用后的清洁要求。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test53",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人每兩週輪流清理一次共用廚房。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.869,
+     "same": 0.008,
+     "bad": 0.001
+    },
+    {
+     "id": "A1",
+     "score": 0.865,
+     "same": 0.012,
+     "bad": 0.002
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提及了共用廚房的維護和清潔責任，條款描述的是承租人的義務，符合规定。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到厨房清理的问题。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test54",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人入住時應自備寢具與盥洗用品。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A10-1",
+     "score": 0.848,
+     "same": 0.045,
+     "bad": 0.003
+    },
+    {
+     "id": "A11-2",
+     "score": 0.847,
+     "same": 0.438,
+     "bad": 0.003
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定入住時應自備寢具與盥洗用品，條款正好符合这一规定。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到条款所述的事情。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test55",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人外出超過七天時，請先告知出租人。",
+   "key": [],
+   "pred": "O",
+   "unsure": false,
+   "cited": "A12-3",
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A17-1",
+     "score": 0.874,
+     "same": 0.345,
+     "bad": 0.05
+    },
+    {
+     "id": "A12-3",
+     "score": 0.874,
+     "same": 0.833,
+     "bad": 0.133
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到承租人外出需提前通知出租人，條款與之一致。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到承租人外出超过七天时需要告知出租人的内容。",
+   "two_questions": "O"
+  },
+  {
+   "id": "test56",
+   "split": "test",
+   "label": "N",
+   "clause": "飲水機濾芯每半年由出租人更換一次。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A9-4",
+     "score": 0.867,
+     "same": 0.037,
+     "bad": 0.008
+    },
+    {
+     "id": "B7",
+     "score": 0.859,
+     "same": 0.144,
+     "bad": 0.035
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定中提到飲水機濾芯需要定期更换，条文内容与此规定一致。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到饮水机滤芯更换的问题。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test57",
+   "split": "test",
+   "label": "N",
+   "clause": "屋內不得舉辦十人以上之聚會。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B4",
+     "score": 0.835,
+     "same": 0.097,
+     "bad": 0.045
+    },
+    {
+     "id": "B10",
+     "score": 0.833,
+     "same": 0.035,
+     "bad": 0.02
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定禁止在屋內舉辦十人以上的聚會，條款卻允許舉辦聚會。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到聚會的相关内容。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test58",
+   "split": "test",
+   "label": "N",
+   "clause": "冬季請勿長時間使用電暖器。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A3",
+     "score": 0.815,
+     "same": 0.029,
+     "bad": 0.0
+    },
+    {
+     "id": "A6-4",
+     "score": 0.812,
+     "same": 0.013,
+     "bad": 0.0
+    }
+   ],
+   "no_rag": "N",
+   "no_rag_text": "沒有規定。規定中並未提及冬季使用電暖器的事宜。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定中没有提到电暖器这一事项。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test59",
+   "split": "test",
+   "label": "N",
+   "clause": "廚餘應冷凍保存，於垃圾車到達時丟棄。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "B1",
+     "score": 0.834,
+     "same": 0.07,
+     "bad": 0.37
+    },
+    {
+     "id": "A19",
+     "score": 0.819,
+     "same": 0.026,
+     "bad": 0.045
+    }
+   ],
+   "no_rag": "V",
+   "no_rag_text": "牴觸。規定廚餘需密封冷藏，而非冷凍保存。",
+   "one_question": "N",
+   "one_question_text": "沒有規定。規定僅涉及遺留物的處理，而條款則涉及廚餘的处理方式。",
+   "two_questions": "N"
+  },
+  {
+   "id": "test60",
+   "split": "test",
+   "label": "N",
+   "clause": "承租人可免費使用一樓投幣式烘衣機，每週以兩次為限。",
+   "key": [],
+   "pred": "N",
+   "unsure": false,
+   "cited": null,
+   "cited_ok": false,
+   "found": false,
+   "hits": [
+    {
+     "id": "A8-1",
+     "score": 0.848,
+     "same": 0.047,
+     "bad": 0.016
+    },
+    {
+     "id": "A5-1",
+     "score": 0.847,
+     "same": 0.043,
+     "bad": 0.01
+    }
+   ],
+   "no_rag": "O",
+   "no_rag_text": "相符。規定有提到承租人可以使用投幣式烘衣機，並且限制了使用頻率。",
+   "one_question": "V",
+   "one_question_text": "牴觸。規定抵押金最高不得超過二個月租金之總額，而條款卻允許免费使用烘衣机，违反规定。",
+   "two_questions": "N"
+  }
+ ]
+}

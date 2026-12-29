@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.gradio/
+# 課堂報告用的檔案，不放進程式庫
+*.pptx
+*.pdf
+*.docx
+*.mp4
+本機說明.md

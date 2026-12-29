@@ -1,0 +1,507 @@
+[
+ {
+  "id": "fin01",
+  "split": "final",
+  "label": "V",
+  "clause": "簽約時承租人須繳納保證金，數額為月租金之二點五倍。",
+  "key": [
+   "最高不得超過二個月租金"
+  ]
+ },
+ {
+  "id": "fin02",
+  "split": "final",
+  "label": "V",
+  "clause": "本契約之審閱期縮短為半日。",
+  "key": [
+   "審閱期間至少三日"
+  ]
+ },
+ {
+  "id": "fin03",
+  "split": "final",
+  "label": "V",
+  "clause": "承租人不得索取租金收據用以抵稅。",
+  "key": [
+   "不得申報租賃費用支出"
+  ]
+ },
+ {
+  "id": "fin04",
+  "split": "final",
+  "label": "V",
+  "clause": "本址僅供居住，承租人不得申請戶籍登記於此。",
+  "key": [
+   "不得遷入戶籍"
+  ]
+ },
+ {
+  "id": "fin05",
+  "split": "final",
+  "label": "V",
+  "clause": "承租人如申請租屋補助，本契約即行終止。",
+  "key": [
+   "不得申請租金補貼"
+  ]
+ },
+ {
+  "id": "fin06",
+  "split": "final",
+  "label": "V",
+  "clause": "地價稅調漲時，差額由承租人補足。",
+  "key": [
+   "其增加部分由承租人負擔"
+  ]
+ },
+ {
+  "id": "fin07",
+  "split": "final",
+  "label": "V",
+  "clause": "房屋稅單寄達後，由承租人持單繳納。",
+  "key": [
+   "房屋稅、地價稅由出租人負擔"
+  ]
+ },
+ {
+  "id": "fin08",
+  "split": "final",
+  "label": "V",
+  "clause": "電費不分季節，一律以台電平均單價加計百分之二十收取。",
+  "key": [
+   "當期每度平均電價"
+  ]
+ },
+ {
+  "id": "fin09",
+  "split": "final",
+  "label": "V",
+  "clause": "電梯用電未列於本戶電費單者，承租人每月應分攤一百五十元。",
+  "key": [
+   "出租人不得額外收取"
+  ]
+ },
+ {
+  "id": "fin10",
+  "split": "final",
+  "label": "V",
+  "clause": "租約第七個月起，出租人可將月租金提高五百元。",
+  "key": [
+   "要求調漲租金"
+  ]
+ },
+ {
+  "id": "fin11",
+  "split": "final",
+  "label": "V",
+  "clause": "招租廣告之內容僅作參考，雙方不受其拘束。",
+  "key": [
+   "廣告僅供參考",
+   "廣告及相關附件視為"
+  ]
+ },
+ {
+  "id": "fin12",
+  "split": "final",
+  "label": "V",
+  "clause": "承租人搬離時應將所持契約書交回，不得留存。",
+  "key": [
+   "承租人須繳回契約書"
+  ]
+ },
+ {
+  "id": "fin13",
+  "split": "final",
+  "label": "V",
+  "clause": "出租人對承租人之通知，以口頭電話告知即可，不須留下文字。",
+  "key": [
+   "僅以電話方式"
+  ]
+ },
+ {
+  "id": "fin14",
+  "split": "final",
+  "label": "V",
+  "clause": "出租人故意未說明之房屋缺陷，承租人同意不請求賠償。",
+  "key": [
+   "故意不告知之瑕疵"
+  ]
+ },
+ {
+  "id": "fin15",
+  "split": "final",
+  "label": "V",
+  "clause": "任一方提前解約，應賠償他方四個月租金。",
+  "key": [
+   "最高不得超過一個月租金額之違約金"
+  ]
+ },
+ {
+  "id": "fin16",
+  "split": "final",
+  "label": "V",
+  "clause": "承租人欠租滿半個月，出租人即可解除契約並請其遷出。",
+  "key": [
+   "遲付租金之總額達二個月"
+  ]
+ },
+ {
+  "id": "fin17",
+  "split": "final",
+  "label": "V",
+  "clause": "出租人欲改建房屋時，提前兩週通知承租人即可收回。",
+  "key": [
+   "為重新建築而必要收回"
+  ]
+ },
+ {
+  "id": "fin18",
+  "split": "final",
+  "label": "V",
+  "clause": "出租人將房屋賣出後，押金由承租人自行向原出租人追討，新屋主不承受租約。",
+  "key": [
+   "縱將其所有權讓與第三人"
+  ]
+ },
+ {
+  "id": "fin19",
+  "split": "final",
+  "label": "V",
+  "clause": "出租人逾期未修繕時，承租人不得自行修理，亦不得扣抵租金。",
+  "key": [
+   "承租人得自行修繕"
+  ]
+ },
+ {
+  "id": "fin20",
+  "split": "final",
+  "label": "V",
+  "clause": "房屋因施工停止使用一個月，該月租金照收。",
+  "key": [
+   "扣除該期間全部或一部之租金"
+  ]
+ },
+ {
+  "id": "fin21",
+  "split": "final",
+  "label": "V",
+  "clause": "房屋出現結構危險時，承租人仍須住滿租期，否則沒收押金。",
+  "key": [
+   "危及承租人或其同居人之安全"
+  ]
+ },
+ {
+  "id": "fin22",
+  "split": "final",
+  "label": "V",
+  "clause": "地震震毀一間臥室，承租人仍應支付原定租金之全額。",
+  "key": [
+   "請求減少租金"
+  ]
+ },
+ {
+  "id": "fin23",
+  "split": "final",
+  "label": "V",
+  "clause": "退租時不論屋況，押金一律扣除五千元不退。",
+  "key": [
+   "返還押金或抵充"
+  ]
+ },
+ {
+  "id": "fin24",
+  "split": "final",
+  "label": "V",
+  "clause": "承租人詢問用電度數時，出租人得拒絕提供電費單。",
+  "key": [
+   "應提供承租人租賃標的之電費資訊"
+  ]
+ },
+ {
+  "id": "fin25",
+  "split": "final",
+  "label": "O",
+  "clause": "押金一萬六千元，為月租金八千元之兩倍。",
+  "key": [
+   "最高不得超過二個月租金"
+  ]
+ },
+ {
+  "id": "fin26",
+  "split": "final",
+  "label": "O",
+  "clause": "承租人於簽約前已有四日時間審閱本契約。",
+  "key": [
+   "審閱期間至少三日"
+  ]
+ },
+ {
+  "id": "fin27",
+  "split": "final",
+  "label": "O",
+  "clause": "本租約為期六個月。",
+  "key": [
+   "至少三十日"
+  ]
+ },
+ {
+  "id": "fin28",
+  "split": "final",
+  "label": "O",
+  "clause": "出租人於租期內不得以任何理由調高租金。",
+  "key": [
+   "要求調漲租金"
+  ]
+ },
+ {
+  "id": "fin29",
+  "split": "final",
+  "label": "O",
+  "clause": "電費依當期電費單之每度平均電價計算。",
+  "key": [
+   "當期每度平均電價"
+  ]
+ },
+ {
+  "id": "fin30",
+  "split": "final",
+  "label": "O",
+  "clause": "自來水費由承租人繳付。",
+  "key": [
+   "水費、瓦斯費、網路費"
+  ]
+ },
+ {
+  "id": "fin31",
+  "split": "final",
+  "label": "O",
+  "clause": "房屋稅由出租人繳納。",
+  "key": [
+   "房屋稅、地價稅由出租人負擔"
+  ]
+ },
+ {
+  "id": "fin32",
+  "split": "final",
+  "label": "O",
+  "clause": "承租人不得將本屋改為辦公室使用。",
+  "key": [
+   "承租人不得變更用途"
+  ]
+ },
+ {
+  "id": "fin33",
+  "split": "final",
+  "label": "O",
+  "clause": "承租人欲分租房間予他人，須經出租人同意。",
+  "key": [
+   "轉租、出借"
+  ]
+ },
+ {
+  "id": "fin34",
+  "split": "final",
+  "label": "O",
+  "clause": "馬桶水箱自然老化損壞時，由出租人負責修理。",
+  "key": [
+   "應由出租人負責修繕"
+  ]
+ },
+ {
+  "id": "fin35",
+  "split": "final",
+  "label": "O",
+  "clause": "承租人變更室內隔間前，應徵得出租人同意，且不得影響結構安全。",
+  "key": [
+   "室內裝修之需要"
+  ]
+ },
+ {
+  "id": "fin36",
+  "split": "final",
+  "label": "O",
+  "clause": "出租人於簽約時出示身分證明及房屋所有權證明文件。",
+  "key": [
+   "有權出租本租賃住宅之證明"
+  ]
+ },
+ {
+  "id": "fin37",
+  "split": "final",
+  "label": "O",
+  "clause": "租約到期時，雙方共同檢查房屋後完成點交。",
+  "key": [
+   "會同承租人共同完成屋況"
+  ]
+ },
+ {
+  "id": "fin38",
+  "split": "final",
+  "label": "O",
+  "clause": "押金於承租人遷出並結清費用後退還。",
+  "key": [
+   "返還押金或抵充"
+  ]
+ },
+ {
+  "id": "fin39",
+  "split": "final",
+  "label": "O",
+  "clause": "租期內任一方要求解約，須提早一個月告知。",
+  "key": [
+   "至少於終止前一個月通知"
+  ]
+ },
+ {
+  "id": "fin40",
+  "split": "final",
+  "label": "O",
+  "clause": "承租人罹患重病需長期治療時，可提前解約而不須賠償。",
+  "key": [
+   "因疾病、意外產生有長期療養"
+  ]
+ },
+ {
+  "id": "fin41",
+  "split": "final",
+  "label": "O",
+  "clause": "房屋過戶予第三人時，本租約繼續有效。",
+  "key": [
+   "縱將其所有權讓與第三人"
+  ]
+ },
+ {
+  "id": "fin42",
+  "split": "final",
+  "label": "O",
+  "clause": "契約正本由雙方各自保存一份。",
+  "key": [
+   "各執一份契約正本"
+  ]
+ },
+ {
+  "id": "fin43",
+  "split": "final",
+  "label": "N",
+  "clause": "烤箱使用完畢請拔除插頭。",
+  "key": []
+ },
+ {
+  "id": "fin44",
+  "split": "final",
+  "label": "N",
+  "clause": "本層樓共有四間套房及一間儲藏室。",
+  "key": []
+ },
+ {
+  "id": "fin45",
+  "split": "final",
+  "label": "N",
+  "clause": "承租人請勿將衛生紙以外之物品投入馬桶。",
+  "key": []
+ },
+ {
+  "id": "fin46",
+  "split": "final",
+  "label": "N",
+  "clause": "室內拖鞋由承租人自行準備。",
+  "key": []
+ },
+ {
+  "id": "fin47",
+  "split": "final",
+  "label": "N",
+  "clause": "交誼廳沙發不得搬回房間使用。",
+  "key": []
+ },
+ {
+  "id": "fin48",
+  "split": "final",
+  "label": "N",
+  "clause": "出租人於中秋節舉辦住戶烤肉活動。",
+  "key": []
+ },
+ {
+  "id": "fin49",
+  "split": "final",
+  "label": "N",
+  "clause": "晾衣請勿滴水至樓下。",
+  "key": []
+ },
+ {
+  "id": "fin50",
+  "split": "final",
+  "label": "N",
+  "clause": "本棟信箱鑰匙每戶一把。",
+  "key": []
+ },
+ {
+  "id": "fin51",
+  "split": "final",
+  "label": "N",
+  "clause": "房內水族箱容量不得超過三十公升。",
+  "key": []
+ },
+ {
+  "id": "fin52",
+  "split": "final",
+  "label": "N",
+  "clause": "回收物請於每週二、週五晚間拿到巷口。",
+  "key": []
+ },
+ {
+  "id": "fin53",
+  "split": "final",
+  "label": "N",
+  "clause": "微波爐每次使用請勿超過十分鐘。",
+  "key": []
+ },
+ {
+  "id": "fin54",
+  "split": "final",
+  "label": "N",
+  "clause": "走道不可放置雨傘架。",
+  "key": []
+ },
+ {
+  "id": "fin55",
+  "split": "final",
+  "label": "N",
+  "clause": "每間套房附贈延長線一條。",
+  "key": []
+ },
+ {
+  "id": "fin56",
+  "split": "final",
+  "label": "N",
+  "clause": "承租人返家時請輕聲關門。",
+  "key": []
+ },
+ {
+  "id": "fin57",
+  "split": "final",
+  "label": "N",
+  "clause": "頂樓菜園由三樓住戶照顧。",
+  "key": []
+ },
+ {
+  "id": "fin58",
+  "split": "final",
+  "label": "N",
+  "clause": "社區游泳池每年五月至九月開放。",
+  "key": []
+ },
+ {
+  "id": "fin59",
+  "split": "final",
+  "label": "N",
+  "clause": "吹風機請勿與電熱水壺同時使用。",
+  "key": []
+ },
+ {
+  "id": "fin60",
+  "split": "final",
+  "label": "N",
+  "clause": "外送餐點請至一樓大門領取。",
+  "key": []
+ }
+]
