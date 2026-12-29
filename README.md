@@ -32,6 +32,7 @@ python -X utf8 app.py
 
 | 檔案 | 內容 |
 |---|---|
+| `LeaseCheck_Slides.pdf` | 英文簡報，12 頁 |
 | `LeaseCheck.ipynb` | 完整 notebook，由上往下執行 |
 | `leasecheck.py` | 檢索與判斷 |
 | `app.py` | 操作介面 |
